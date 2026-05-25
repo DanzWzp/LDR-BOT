@@ -1,0 +1,122 @@
+[
+  {
+    "name": "Nasi Goreng Spesial",
+    "time": "20 menit",
+    "ingredients": ["Nasi putih", "Telur", "Bawang putih", "Kecap manis", "Cabai", "Garam"],
+    "steps": ["Tumis bawang putih dan cabai", "Masukkan telur, orak-arik", "Tambahkan nasi dan kecap", "Aduk rata, sajikan hangat"]
+  },
+  {
+    "name": "Aglio e Olio",
+    "time": "15 menit",
+    "ingredients": ["Spaghetti", "Bawang putih", "Minyak zaitun", "Cabai kering", "Peterseli", "Keju parut"],
+    "steps": ["Rebus pasta al dente", "Tumis bawang putih & cabai di minyak zaitun", "Campur pasta, aduk", "Taburi peterseli & keju"]
+  },
+  {
+    "name": "Pancake Fluffy",
+    "time": "20 menit",
+    "ingredients": ["Tepung terigu", "Telur", "Susu", "Gula", "Baking powder", "Mentega"],
+    "steps": ["Campur bahan kering", "Tambahkan telur & susu, aduk", "Panggang di teflon", "Sajikan dengan madu/sirup"]
+  },
+  {
+    "name": "Telur Dadar Padang",
+    "time": "15 menit",
+    "ingredients": ["Telur", "Daun bawang", "Tepung", "Cabai", "Bawang merah", "Garam"],
+    "steps": ["Kocok telur dengan bumbu", "Tuang ke minyak panas", "Goreng tebal hingga matang", "Sajikan dengan nasi"]
+  },
+  {
+    "name": "Sandwich Telur Keju",
+    "time": "10 menit",
+    "ingredients": ["Roti tawar", "Telur", "Keju", "Mayones", "Selada", "Tomat"],
+    "steps": ["Goreng telur mata sapi", "Olesi roti dengan mayones", "Susun telur, keju, selada, tomat", "Tutup & potong dua"]
+  },
+  {
+    "name": "Mie Goreng Rumahan",
+    "time": "15 menit",
+    "ingredients": ["Mie telur", "Sawi", "Telur", "Bawang putih", "Kecap", "Saus tiram"],
+    "steps": ["Rebus mie setengah matang", "Tumis bawang & telur", "Masukkan mie, sawi, saus", "Aduk hingga meresap"]
+  },
+  {
+    "name": "Sup Krim Jagung",
+    "time": "25 menit",
+    "ingredients": ["Jagung manis", "Susu cair", "Tepung maizena", "Bawang bombay", "Mentega", "Lada"],
+    "steps": ["Tumis bawang bombay", "Masukkan jagung & susu", "Kentalkan dengan maizena", "Bumbui lada & garam"]
+  },
+  {
+    "name": "French Toast",
+    "time": "15 menit",
+    "ingredients": ["Roti tawar", "Telur", "Susu", "Kayu manis", "Gula", "Mentega"],
+    "steps": ["Kocok telur, susu, kayu manis", "Celup roti", "Panggang dengan mentega", "Taburi gula halus"]
+  },
+  {
+    "name": "Tumis Brokoli Bawang Putih",
+    "time": "15 menit",
+    "ingredients": ["Brokoli", "Bawang putih", "Saus tiram", "Wortel", "Minyak", "Garam"],
+    "steps": ["Rebus sebentar brokoli", "Tumis bawang putih", "Masukkan sayur & saus tiram", "Aduk cepat, angkat"]
+  },
+  {
+    "name": "Onigiri Tuna Mayo",
+    "time": "20 menit",
+    "ingredients": ["Nasi", "Tuna kaleng", "Mayones", "Nori", "Garam", "Wijen"],
+    "steps": ["Campur tuna & mayones", "Bentuk nasi segitiga", "Isi dengan tuna", "Bungkus nori"]
+  },
+  {
+    "name": "Smoothie Bowl Pisang",
+    "time": "10 menit",
+    "ingredients": ["Pisang beku", "Yogurt", "Madu", "Granola", "Stroberi", "Chia seed"],
+    "steps": ["Blender pisang & yogurt", "Tuang ke mangkuk", "Tambah topping granola & buah", "Siram madu"]
+  },
+  {
+    "name": "Capcay Kuah",
+    "time": "25 menit",
+    "ingredients": ["Aneka sayur", "Bakso", "Bawang putih", "Saus tiram", "Maizena", "Kaldu"],
+    "steps": ["Tumis bawang putih", "Masukkan sayur & bakso", "Tambah kaldu & saus", "Kentalkan, sajikan"]
+  },
+  {
+    "name": "Pisang Goreng Crispy",
+    "time": "20 menit",
+    "ingredients": ["Pisang", "Tepung terigu", "Tepung beras", "Gula", "Air es", "Minyak"],
+    "steps": ["Buat adonan tepung", "Celup pisang", "Goreng hingga keemasan", "Taburi gula/keju"]
+  },
+  {
+    "name": "Quesadilla Keju",
+    "time": "15 menit",
+    "ingredients": ["Tortilla", "Keju", "Ayam suwir", "Jagung", "Paprika", "Saus salsa"],
+    "steps": ["Isi tortilla dengan bahan", "Lipat & panggang", "Balik hingga keju leleh", "Potong & beri salsa"]
+  },
+  {
+    "name": "Omurice",
+    "time": "25 menit",
+    "ingredients": ["Nasi", "Telur", "Ayam", "Saus tomat", "Bawang bombay", "Mentega"],
+    "steps": ["Tumis nasi dengan saus tomat", "Buat dadar telur tipis", "Bungkus nasi dengan telur", "Hias dengan saus"]
+  },
+  {
+    "name": "Salad Buah Yogurt",
+    "time": "10 menit",
+    "ingredients": ["Aneka buah", "Yogurt", "Susu kental manis", "Keju", "Mayones", "Madu"],
+    "steps": ["Potong buah dadu", "Campur yogurt, mayones, SKM", "Aduk dengan buah", "Taburi keju parut"]
+  },
+  {
+    "name": "Roti Bakar Cokelat Pisang",
+    "time": "10 menit",
+    "ingredients": ["Roti tawar", "Selai cokelat", "Pisang", "Mentega", "Keju", "Meses"],
+    "steps": ["Olesi roti dengan mentega", "Panggang sebentar", "Beri cokelat & pisang", "Tutup, potong dua"]
+  },
+  {
+    "name": "Bakso Kuah Sederhana",
+    "time": "30 menit",
+    "ingredients": ["Bakso", "Mie", "Sawi", "Bawang putih", "Kaldu", "Daun bawang"],
+    "steps": ["Rebus kaldu & bawang", "Masukkan bakso", "Tata mie & sawi di mangkuk", "Siram kuah panas"]
+  },
+  {
+    "name": "Dalgona Coffee",
+    "time": "10 menit",
+    "ingredients": ["Kopi instan", "Gula", "Air panas", "Susu", "Es batu", "Cokelat bubuk"],
+    "steps": ["Kocok kopi, gula, air panas", "Hingga creamy & kaku", "Tuang susu + es", "Beri foam kopi di atas"]
+  },
+  {
+    "name": "Tahu Tek Telur",
+    "time": "20 menit",
+    "ingredients": ["Tahu", "Telur", "Lontong", "Tauge", "Bumbu kacang", "Kerupuk"],
+    "steps": ["Goreng tahu & telur", "Potong-potong", "Tata dengan lontong & tauge", "Siram bumbu kacang petis"]
+  }
+]

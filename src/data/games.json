@@ -1,0 +1,14 @@
+[
+  { "name": "skribbl.io", "url": "https://skribbl.io", "desc": "Tebak gambar bergiliran. Bikin room privat, bagikan link." },
+  { "name": "Gartic Phone", "url": "https://garticphone.com", "desc": "Telepon rusak versi gambar, dijamin ngakak." },
+  { "name": "Chess.com", "url": "https://chess.com", "desc": "Main catur online, bisa video call sambil mikir." },
+  { "name": "Codenames (Horsepaste)", "url": "https://horsepaste.com", "desc": "Tebak kata dari petunjuk satu kata." },
+  { "name": "Drawbattle", "url": "https://drawbattle.io", "desc": "Adu cepat menggambar dan menebak." },
+  { "name": "Skribbl alternatif: Pictionary", "url": "https://www.pictionary.com", "desc": "Klasik tebak gambar." },
+  { "name": "Among Us (online)", "url": "https://www.innersloth.com/games/among-us/", "desc": "Cari impostor, butuh teman lain juga." },
+  { "name": "Words With Friends", "url": "https://www.zynga.com/games/words-with-friends-2/", "desc": "Scrabble versi santai bisa jalan beda waktu." },
+  { "name": "Jackbox Party Pack", "url": "https://www.jackboxgames.com", "desc": "Satu beli, satu share screen, main bareng." },
+  { "name": "GeoGuessr", "url": "https://www.geoguessr.com", "desc": "Tebak lokasi di peta dunia, seru buat berdua." },
+  { "name": "Quizlet Live / Kahoot", "url": "https://kahoot.it", "desc": "Bikin kuis tentang hubungan kalian." },
+  { "name": "2 Player Games Portal", "url": "https://www.2playergames.org", "desc": "Banyak mini-games dua pemain." }
+]

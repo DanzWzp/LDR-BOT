@@ -1,0 +1,206 @@
+// LoveSync Bot â Prisma schema
+// NOTE: The spec lists a `Promise` model. We name the model `CouplePromise`
+// (mapped to table "Promise") to avoid shadowing the global JS `Promise` type
+// in generated TypeScript. Behaviour and table name match the spec.
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider  = "postgresql"
+  url       = env("DATABASE_URL")
+  directUrl = env("DIRECT_URL")
+}
+
+enum MediaType {
+  TEXT
+  PHOTO
+  VOICE
+}
+
+enum Deck {
+  AARON_36
+  DEEP_TALK
+  FUTURE
+  FANTASY
+}
+
+enum TimerType {
+  SLEEP
+  WORKOUT
+  STUDY
+  MEAL
+}
+
+model User {
+  id         String   @id @default(cuid())
+  telegramId String   @unique
+  name       String?
+  timezone   String?
+  city       String?
+  lat        Float?
+  lon        Float?
+  language   String   @default("id")
+  createdAt  DateTime @default(now())
+
+  coupleAsUser1 Couple? @relation("CoupleUser1")
+  coupleAsUser2 Couple? @relation("CoupleUser2")
+}
+
+model Couple {
+  id              String   @id @default(cuid())
+  user1Id         String   @unique
+  user2Id         String   @unique
+  anniversaryDate DateTime?
+  nextMeetupDate  DateTime?
+  playlistUrl     String?
+  createdAt       DateTime @default(now())
+
+  user1 User @relation("CoupleUser1", fields: [user1Id], references: [id], onDelete: Cascade)
+  user2 User @relation("CoupleUser2", fields: [user2Id], references: [id], onDelete: Cascade)
+
+  diaryEntries     DiaryEntry[]
+  moodLogs         MoodLog[]
+  letters          Letter[]
+  questionSessions QuestionSession[]
+  timers           Timer[]
+  promises         CouplePromise[]
+  milestones       Milestone[]
+}
+
+model PairingCode {
+  id        String   @id @default(cuid())
+  code      String   @unique
+  userId    String
+  expiresAt DateTime
+  createdAt DateTime @default(now())
+
+  @@index([userId])
+}
+
+model DiaryEntry {
+  id        String    @id @default(cuid())
+  coupleId  String
+  authorId  String
+  content   String?
+  mediaType MediaType @default(TEXT)
+  mediaUrl  String?
+  createdAt DateTime  @default(now())
+
+  couple Couple @relation(fields: [coupleId], references: [id], onDelete: Cascade)
+
+  @@index([coupleId, createdAt])
+}
+
+model MoodLog {
+  id        String   @id @default(cuid())
+  userId    String
+  coupleId  String
+  scale     Int // 1..5
+  emoji     String
+  note      String?
+  createdAt DateTime @default(now())
+
+  couple Couple @relation(fields: [coupleId], references: [id], onDelete: Cascade)
+
+  @@index([coupleId, createdAt])
+  @@index([userId, createdAt])
+}
+
+model CurrentStatus {
+  id          String   @id @default(cuid())
+  userId      String   @unique
+  activity    String?
+  customEmoji String?
+  updatedAt   DateTime @updatedAt
+}
+
+model Letter {
+  id          String   @id @default(cuid())
+  coupleId    String
+  authorId    String
+  recipientId String
+  content     String
+  mediaUrl    String?
+  deliverAt   DateTime
+  delivered   Boolean  @default(false)
+  createdAt   DateTime @default(now())
+
+  couple Couple @relation(fields: [coupleId], references: [id], onDelete: Cascade)
+
+  @@index([delivered, deliverAt])
+  @@index([recipientId])
+  @@index([authorId])
+}
+
+model QuestionSession {
+  id             String   @id @default(cuid())
+  coupleId       String
+  deck           Deck
+  currentIndex   Int      @default(0)
+  lastAnsweredAt DateTime?
+  createdAt      DateTime @default(now())
+
+  couple  Couple           @relation(fields: [coupleId], references: [id], onDelete: Cascade)
+  answers QuestionAnswer[]
+
+  @@index([coupleId])
+}
+
+model QuestionAnswer {
+  id            String   @id @default(cuid())
+  sessionId     String
+  questionIndex Int
+  userId        String
+  answer        String
+  createdAt     DateTime @default(now())
+
+  session QuestionSession @relation(fields: [sessionId], references: [id], onDelete: Cascade)
+
+  @@unique([sessionId, questionIndex, userId])
+}
+
+model Timer {
+  id            String    @id @default(cuid())
+  coupleId      String
+  type          TimerType
+  startsAt      DateTime
+  durationMin   Int
+  initiatorId   String
+  partnerJoined Boolean   @default(false)
+  createdAt     DateTime  @default(now())
+
+  couple Couple @relation(fields: [coupleId], references: [id], onDelete: Cascade)
+
+  @@index([coupleId, createdAt])
+}
+
+model CouplePromise {
+  id          String    @id @default(cuid())
+  coupleId    String
+  title       String
+  description String?
+  targetDate  DateTime?
+  progress    Int       @default(0) // 0..100
+  completed   Boolean   @default(false)
+  createdBy   String
+  createdAt   DateTime  @default(now())
+
+  couple Couple @relation(fields: [coupleId], references: [id], onDelete: Cascade)
+
+  @@index([coupleId])
+  @@map("Promise")
+}
+
+model Milestone {
+  id         String   @id @default(cuid())
+  coupleId   String
+  type       String
+  achievedAt DateTime @default(now())
+  daysCount  Int
+
+  couple Couple @relation(fields: [coupleId], references: [id], onDelete: Cascade)
+
+  @@unique([coupleId, type])
+}

@@ -1,0 +1,14 @@
+[
+  { "title": "The Notebook", "year": 2004, "genre": "Romance", "note": "Klasik bikin baper." },
+  { "title": "About Time", "year": 2013, "genre": "Romance/Fantasy", "note": "Soal waktu & cinta, pas buat LDR." },
+  { "title": "La La Land", "year": 2016, "genre": "Musical/Romance", "note": "Visual & musik memukau." },
+  { "title": "Your Name (Kimi no Na wa)", "year": 2016, "genre": "Anime/Romance", "note": "Dua orang terhubung melintasi jarak." },
+  { "title": "Before Sunrise", "year": 1995, "genre": "Romance/Drama", "note": "Obrolan dalam yang romantis." },
+  { "title": "Spider-Man: Into the Spider-Verse", "year": 2018, "genre": "Animation/Action", "note": "Seru & visual gila." },
+  { "title": "Knives Out", "year": 2019, "genre": "Mystery/Comedy", "note": "Tebak-tebakan pelaku bareng." },
+  { "title": "The Grand Budapest Hotel", "year": 2014, "genre": "Comedy/Drama", "note": "Estetik & lucu." },
+  { "title": "Inception", "year": 2010, "genre": "Sci-Fi/Thriller", "note": "Banyak bahan diskusi setelah nonton." },
+  { "title": "Coco", "year": 2017, "genre": "Animation/Family", "note": "Hangat & bikin mewek." },
+  { "title": "Howl's Moving Castle", "year": 2004, "genre": "Anime/Fantasy", "note": "Dongeng manis Ghibli." },
+  { "title": "Crazy Rich Asians", "year": 2018, "genre": "Romance/Comedy", "note": "Ringan & menyenangkan." }
+]
